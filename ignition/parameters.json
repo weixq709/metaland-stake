@@ -1,0 +1,7 @@
+{
+    "MetaNodeStakeModule": {
+        "startBlock": 0,
+        "endBlock": 100,
+        "rewardsPerBlock": 88
+    }
+}
