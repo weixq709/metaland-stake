@@ -7,7 +7,9 @@
     "compile": "npx hardhat compile",
     "build": "npx hardhat build",
     "test": "npx hardhat test",
-    "deploy:local": "npx hardhat ignition deploy ignition/modules/main.ts --network local --parameters ignition/parameters.json"
+    "test:coverage": "npx hardhat test --coverage",
+    "deploy:local": "npx hardhat ignition deploy ignition/modules/main.ts --network local --parameters ignition/parameters.json",
+    "redeploy:local": "npm run deploy:local -- --reset"
   },
   "author": "",
   "license": "ISC",
